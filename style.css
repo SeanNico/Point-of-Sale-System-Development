@@ -1,0 +1,185 @@
+:root {
+    --paper: #f5f2ec;
+    --card: #fffdf9;
+    --ink: #1f1e1b;
+    --mute: #7b766c;
+    --line: #e3ddd1;
+    --clay: #a8502c;
+}
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Work Sans", system-ui, sans-serif;
+    font-size: 15px;
+}
+
+h1,
+h2,
+h3,
+.brand {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.brand {
+  font-size: 1.35rem;
+}
+.topbar {
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.nav-link-x {
+  color: var(--mute);
+  background: none;
+  border: 0;
+  padding: 0.4rem 0.2rem;
+  margin-right: 1.4rem;
+  border-bottom: 2px solid transparent;
+}
+.nav-link-x.active {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1.25rem;
+}
+.label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--mute);
+}
+.stat {
+  font-family: "Fraunces", serif;
+  font-size: 1.9rem;
+}
+.form-control,
+.form-select {
+  border-radius: 4px;
+  border-color: var(--line);
+  background: var(--card);
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--ink);
+  box-shadow: none;
+}
+.btn-ink {
+  background: var(--ink);
+  color: #fff;
+  border-radius: 4px;
+  border: 1px solid var(--ink);
+}
+.btn-ink:hover {
+  background: #000;
+  color: #fff;
+}
+.btn-ink:disabled {
+  background: #b9b4a9;
+  border-color: #b9b4a9;
+  color: #fff;
+}
+.btn-line {
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 4px;
+  color: var(--ink);
+}
+.btn-line:hover {
+  border-color: var(--ink);
+}
+.chip {
+  border: 1px solid var(--line);
+  background: none;
+  border-radius: 20px;
+  padding: 0.2rem 0.85rem;
+  font-size: 0.85rem;
+  color: var(--mute);
+}
+.chip.active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+.product {
+  text-align: left;
+  width: 100%;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.85rem;
+  height: 100%;
+  transition: border-color 0.15s;
+}
+.product:hover {
+  border-color: var(--ink);
+}
+.product small {
+  color: var(--mute);
+}
+.price {
+  color: var(--clay);
+  font-weight: 500;
+}
+.row-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.qty button {
+  width: 26px;
+  height: 26px;
+  line-height: 1;
+  padding: 0;
+}
+.order-scroll {
+  max-height: 300px;
+  overflow: auto;
+}
+.receipt {
+  font-family: "Courier New", monospace;
+  font-size: 0.85rem;
+}
+.receipt hr {
+  border-top: 1px dashed #999;
+  opacity: 1;
+}
+.note {
+  border-left: 2px solid var(--clay);
+  padding-left: 0.8rem;
+  margin-bottom: 1rem;
+}
+.x {
+  background: none;
+  border: 0;
+  color: var(--mute);
+}
+.x:hover {
+  color: var(--clay);
+}
+.view {
+  display: none;
+}
+.view.show {
+  display: block;
+}
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #receiptBody,
+  #receiptBody * {
+    visibility: visible;
+  }
+  #receiptBody {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+}
